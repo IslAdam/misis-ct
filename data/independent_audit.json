@@ -1,0 +1,44 @@
+{
+  "checks": {
+    "row_total_109800": true,
+    "each_scenario_algorithm_has_18300": true,
+    "query_ids_unique_within_pair": true,
+    "all_sources_active": true,
+    "all_replica_counts_in_range": true,
+    "all_failures_when_zero_replicas": true,
+    "paired_query_inputs_and_outcomes_identical": true,
+    "Kademlia_messages_equal_RPC_count": true,
+    "Kademlia_physical_transmissions_cover_protocol_messages": true,
+    "Ping_physical_transmissions_equal_edge_messages": true,
+    "max_parallel_not_above_alpha": true,
+    "FIND_NODE_response_not_above_k": true,
+    "successful_queries_have_finite_latency_and_hops": true,
+    "summary_recomputed_from_raw_rows": true,
+    "unique_1400_node_ids": true,
+    "exported_graph_connected_1400_nodes_5600_edges": true,
+    "ID_physical_index_correlation_small": true,
+    "112_permanent_mass_departures": true,
+    "mass_failure_is_exactly_at_minute_30": true,
+    "no_departed_node_sources_after_mass_failure": true,
+    "service_recovery_not_required": true,
+    "routing_state_recovery_right_censored_over_30m": true,
+    "primary_validation_report_consistent": true
+  },
+  "all_checks_passed": true,
+  "rows": 109800,
+  "pearson_id_topology_diagnostic": 0.003653444417291537,
+  "physical_transmission_reduction_factors": {
+    "stable": 19.070465917562746,
+    "churn": 21.754061504824374,
+    "mass_failure": 19.79665958079953
+  },
+  "software_versions": {
+    "python": "3.13.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "networkx": "3.6.1",
+    "matplotlib": "3.10.8"
+  }
+}

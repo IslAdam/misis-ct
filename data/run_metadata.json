@@ -1,0 +1,568 @@
+{
+  "config": {
+    "variant": 35,
+    "student": "Исланов Адам",
+    "group": "Указать группу",
+    "nodes": 1400,
+    "failure_percent": 8,
+    "requests_per_scenario": 18300,
+    "duration_minutes": 60,
+    "seed": 35,
+    "graph": {
+      "model": "connected Watts-Strogatz undirected graph",
+      "degree": 8,
+      "rewiring_probability": 0.12
+    },
+    "kademlia": {
+      "id_bits": 160,
+      "bucket_size_k": 20,
+      "parallelism_alpha": 3,
+      "max_contact_queries": 80,
+      "routing_table_refresh_minutes": 5.0,
+      "refresh_phase_minutes": 2.5,
+      "failed_contact_timeout_ms": 250.0,
+      "lookup_timeout_ms": 2000.0,
+      "replication_factor": 3,
+      "refresh_buckets_per_node_per_cycle": 1,
+      "join_bootstrap_contacts": 1
+    },
+    "churn": {
+      "mean_online_minutes": 7.5,
+      "target_unavailability_percent": 8.0,
+      "mean_offline_minutes": 0.6521739130434783,
+      "initialization": "stationary_alternating_exponential"
+    },
+    "mass_failure": {
+      "time_minute": 30.0,
+      "nodes_percent": 8.0,
+      "duration_minutes": null,
+      "behavior": "permanent_leave_until_end_of_simulation"
+    },
+    "network_timing": {
+      "one_way_link_ms": 2.0,
+      "node_processing_ms": 0.5
+    },
+    "ping_pong": {
+      "description": "Flood PING over currently active graph links with duplicate suppression; first reachable replica returns PONG on the BFS parent path",
+      "lookup_timeout_ms": 2000.0
+    }
+  },
+  "graph": {
+    "nodes": 1400,
+    "edges": 5600,
+    "mean_degree": 8.0,
+    "mean_shortest_path_hops": 5.020237925048504,
+    "diameter_hops": 8,
+    "average_clustering": 0.43304844361987216,
+    "connected": true,
+    "graph_seed_used": 35
+  },
+  "id_independence": {
+    "pearson_physical_index_gap_vs_xor_bucket": 0.003653444417291536,
+    "spearman_physical_index_gap_vs_xor_bucket": -0.007572739852372078,
+    "id_assignment": "independent random 160-bit IDs in draw order; not sorted by physical node index"
+  },
+  "replication_factor": 3,
+  "id_assignment": "160-bit uniformly drawn unique values, retained in random draw order",
+  "workload": {
+    "queries_per_scenario_algorithm": 18300,
+    "total_paired_keys": 18300,
+    "source_selection": "uniform among active nodes at each query time",
+    "query_time_distribution": "uniform over [0, 60 min], sorted chronologically"
+  },
+  "mass_failure_selected_nodes": [
+    7,
+    12,
+    17,
+    20,
+    34,
+    39,
+    49,
+    51,
+    56,
+    61,
+    84,
+    85,
+    90,
+    94,
+    105,
+    130,
+    135,
+    139,
+    145,
+    146,
+    152,
+    165,
+    183,
+    190,
+    216,
+    226,
+    236,
+    260,
+    271,
+    309,
+    325,
+    340,
+    341,
+    391,
+    429,
+    438,
+    465,
+    484,
+    507,
+    518,
+    560,
+    562,
+    571,
+    577,
+    612,
+    627,
+    643,
+    655,
+    681,
+    685,
+    687,
+    710,
+    712,
+    732,
+    736,
+    766,
+    791,
+    799,
+    800,
+    807,
+    824,
+    848,
+    849,
+    853,
+    854,
+    864,
+    892,
+    927,
+    953,
+    957,
+    977,
+    980,
+    986,
+    993,
+    1004,
+    1015,
+    1036,
+    1040,
+    1046,
+    1057,
+    1089,
+    1095,
+    1104,
+    1107,
+    1109,
+    1124,
+    1128,
+    1150,
+    1166,
+    1173,
+    1185,
+    1189,
+    1193,
+    1196,
+    1208,
+    1240,
+    1249,
+    1262,
+    1268,
+    1269,
+    1273,
+    1277,
+    1279,
+    1288,
+    1290,
+    1301,
+    1316,
+    1324,
+    1361,
+    1372,
+    1388,
+    1391
+  ],
+  "recovery": {
+    "service_recovery_minutes": {
+      "Kademlia": null,
+      "Ping-pong": null
+    },
+    "routing_state_recovery_minutes": {
+      "Kademlia": null,
+      "Ping-pong": null
+    },
+    "baseline": {
+      "Kademlia": 100.0,
+      "Ping-pong": 100.0
+    },
+    "status": {
+      "Kademlia": "Порог 95% базовой успешности не пересекался; восстановление сервиса не требовалось. Порог живых контактов в таблицах не достигнут до конца наблюдения.",
+      "Ping-pong": "Порог 95% базовой успешности не пересекался; восстановление сервиса не требовалось. Ping-pong не хранит таблиц маршрутизации."
+    }
+  },
+  "validation": {
+    "expected_row_count": true,
+    "rows_total": 109800,
+    "per_scenario_algorithm_counts": {
+      "churn/Kademlia": 18300,
+      "churn/Ping-pong": 18300,
+      "mass_failure/Kademlia": 18300,
+      "mass_failure/Ping-pong": 18300,
+      "stable/Kademlia": 18300,
+      "stable/Ping-pong": 18300
+    },
+    "all_source_replicas_paired": true,
+    "paired_success_outcomes_identical": true,
+    "all_failed_searches_had_zero_available_replicas": true,
+    "replica_availability_recorded": true,
+    "all_sources_active_by_generation": true,
+    "unique_algorithm_query_keys": true,
+    "success_values_binary": true,
+    "nonnegative_messages_and_transmissions": true,
+    "k_bucket_capacity_respected_initial": true,
+    "no_self_contacts_initial": true,
+    "graph_connected": true,
+    "mass_failure_selected_count": 112,
+    "id_independence": {
+      "pearson_physical_index_gap_vs_xor_bucket": 0.003653444417291536,
+      "spearman_physical_index_gap_vs_xor_bucket": -0.007572739852372078,
+      "id_assignment": "independent random 160-bit IDs in draw order; not sorted by physical node index"
+    },
+    "max_parallel_observed": 3,
+    "alpha_limit_respected": true,
+    "max_find_reply_contacts": 20,
+    "find_reply_respects_k": true,
+    "kad_messages_equal_rpc_requests_plus_responses": true,
+    "ping_physical_transmissions_equal_messages": true,
+    "kad_physical_transmissions_cover_messages": true,
+    "mass_failure_nodes_active_before_30": true,
+    "mass_failure_nodes_never_sources_after_30": true,
+    "mass_failure_pre_event_query_count": 9260,
+    "mass_failure_post_event_query_count": 9040,
+    "latencies_finite_successful": true,
+    "no_missing_hops_successful": true,
+    "scenario_active_replica_consistency": true,
+    "failed_queries_by_scenario": {
+      "stable": 0,
+      "churn": 14,
+      "mass_failure": 3
+    },
+    "zero_available_replica_failures_by_scenario": {
+      "stable": 0,
+      "churn": 14,
+      "mass_failure": 3
+    }
+  },
+  "scenarios": {
+    "stable": {
+      "maintenance": {
+        "Kademlia": 8.580738095238033,
+        "Ping-pong": 0.0,
+        "total_control_messages": 720782,
+        "control_physical_hop_transmissions": 3617690,
+        "refresh_queries": 16800,
+        "bootstrap_queries": 0,
+        "active_node_minutes": 84000.00000000061
+      },
+      "state": {
+        "initial_mean_contacts": 140.88357142857143,
+        "initial_std_contacts": 5.105885414242254,
+        "mean_query_source_contacts": 140.89251366120217,
+        "std_query_source_contacts": 5.094331611462813
+      },
+      "events": {
+        "joins": 0,
+        "leaves": 0,
+        "realized_availability_percent": 100.0,
+        "refresh_queries": 16800,
+        "bootstrap_queries": 0,
+        "permanent_departures": 0
+      },
+      "event_log": [
+        {
+          "time_min": 2.5,
+          "type": "refresh",
+          "active_nodes": 1400,
+          "messages": 56000
+        },
+        {
+          "time_min": 7.5,
+          "type": "refresh",
+          "active_nodes": 1400,
+          "messages": 112000
+        },
+        {
+          "time_min": 12.5,
+          "type": "refresh",
+          "active_nodes": 1400,
+          "messages": 168000
+        },
+        {
+          "time_min": 17.5,
+          "type": "refresh",
+          "active_nodes": 1400,
+          "messages": 224008
+        },
+        {
+          "time_min": 22.5,
+          "type": "refresh",
+          "active_nodes": 1400,
+          "messages": 280246
+        },
+        {
+          "time_min": 27.5,
+          "type": "refresh",
+          "active_nodes": 1400,
+          "messages": 337672
+        },
+        {
+          "time_min": 32.5,
+          "type": "refresh",
+          "active_nodes": 1400,
+          "messages": 397522
+        },
+        {
+          "time_min": 37.5,
+          "type": "refresh",
+          "active_nodes": 1400,
+          "messages": 460532
+        },
+        {
+          "time_min": 42.5,
+          "type": "refresh",
+          "active_nodes": 1400,
+          "messages": 527108
+        },
+        {
+          "time_min": 47.5,
+          "type": "refresh",
+          "active_nodes": 1400,
+          "messages": 595702
+        },
+        {
+          "time_min": 52.5,
+          "type": "refresh",
+          "active_nodes": 1400,
+          "messages": 661080
+        },
+        {
+          "time_min": 57.5,
+          "type": "refresh",
+          "active_nodes": 1400,
+          "messages": 720782
+        }
+      ]
+    },
+    "churn": {
+      "maintenance": {
+        "Kademlia": 8.784151848841084,
+        "Ping-pong": 0.0,
+        "total_control_messages": 679049,
+        "control_physical_hop_transmissions": 3407223,
+        "refresh_queries": 15508,
+        "bootstrap_queries": 10363,
+        "active_node_minutes": 77303.87767483649
+      },
+      "state": {
+        "initial_mean_contacts": 140.8346394984326,
+        "initial_std_contacts": 5.0961045433738414,
+        "mean_query_source_contacts": 140.793825136612,
+        "std_query_source_contacts": 5.079138194858663
+      },
+      "events": {
+        "joins": 10363,
+        "leaves": 10372,
+        "realized_availability_percent": 92.02842580337693,
+        "refresh_queries": 15508,
+        "bootstrap_queries": 10363,
+        "permanent_departures": 0
+      },
+      "event_log": [
+        {
+          "time_min": 2.5,
+          "type": "refresh",
+          "active_nodes": 1276,
+          "messages": 51971
+        },
+        {
+          "time_min": 7.5,
+          "type": "refresh",
+          "active_nodes": 1312,
+          "messages": 106538
+        },
+        {
+          "time_min": 12.5,
+          "type": "refresh",
+          "active_nodes": 1271,
+          "messages": 159138
+        },
+        {
+          "time_min": 17.5,
+          "type": "refresh",
+          "active_nodes": 1291,
+          "messages": 212891
+        },
+        {
+          "time_min": 22.5,
+          "type": "refresh",
+          "active_nodes": 1301,
+          "messages": 267068
+        },
+        {
+          "time_min": 27.5,
+          "type": "refresh",
+          "active_nodes": 1288,
+          "messages": 321357
+        },
+        {
+          "time_min": 32.5,
+          "type": "refresh",
+          "active_nodes": 1282,
+          "messages": 376762
+        },
+        {
+          "time_min": 37.5,
+          "type": "refresh",
+          "active_nodes": 1312,
+          "messages": 435859
+        },
+        {
+          "time_min": 42.5,
+          "type": "refresh",
+          "active_nodes": 1290,
+          "messages": 495745
+        },
+        {
+          "time_min": 47.5,
+          "type": "refresh",
+          "active_nodes": 1293,
+          "messages": 557559
+        },
+        {
+          "time_min": 52.5,
+          "type": "refresh",
+          "active_nodes": 1304,
+          "messages": 619752
+        },
+        {
+          "time_min": 57.5,
+          "type": "refresh",
+          "active_nodes": 1288,
+          "messages": 678171
+        }
+      ]
+    },
+    "mass_failure": {
+      "maintenance": {
+        "Kademlia": 8.50674603174595,
+        "Ping-pong": 0.0,
+        "total_control_messages": 685984,
+        "control_physical_hop_transmissions": 3444536,
+        "refresh_queries": 16128,
+        "bootstrap_queries": 0,
+        "active_node_minutes": 80640.00000000077
+      },
+      "state": {
+        "initial_mean_contacts": 140.88357142857143,
+        "initial_std_contacts": 5.105885414242254,
+        "mean_query_source_contacts": 140.858087431694,
+        "std_query_source_contacts": 5.104120831204849
+      },
+      "events": {
+        "joins": 0,
+        "leaves": 112,
+        "realized_availability_percent": 96.0,
+        "refresh_queries": 16128,
+        "bootstrap_queries": 0,
+        "permanent_departures": 112
+      },
+      "event_log": [
+        {
+          "time_min": 2.5,
+          "type": "refresh",
+          "active_nodes": 1400,
+          "messages": 56000
+        },
+        {
+          "time_min": 7.5,
+          "type": "refresh",
+          "active_nodes": 1400,
+          "messages": 112000
+        },
+        {
+          "time_min": 12.5,
+          "type": "refresh",
+          "active_nodes": 1400,
+          "messages": 168000
+        },
+        {
+          "time_min": 17.5,
+          "type": "refresh",
+          "active_nodes": 1400,
+          "messages": 224002
+        },
+        {
+          "time_min": 22.5,
+          "type": "refresh",
+          "active_nodes": 1400,
+          "messages": 280202
+        },
+        {
+          "time_min": 27.5,
+          "type": "refresh",
+          "active_nodes": 1400,
+          "messages": 337582
+        },
+        {
+          "time_min": 30.0,
+          "type": "mass_leave",
+          "nodes": 112,
+          "active_nodes": 1288
+        },
+        {
+          "time_min": 32.5,
+          "type": "refresh",
+          "active_nodes": 1288,
+          "messages": 392555
+        },
+        {
+          "time_min": 37.5,
+          "type": "refresh",
+          "active_nodes": 1288,
+          "messages": 450075
+        },
+        {
+          "time_min": 42.5,
+          "type": "refresh",
+          "active_nodes": 1288,
+          "messages": 510805
+        },
+        {
+          "time_min": 47.5,
+          "type": "refresh",
+          "active_nodes": 1288,
+          "messages": 572663
+        },
+        {
+          "time_min": 52.5,
+          "type": "refresh",
+          "active_nodes": 1288,
+          "messages": 631446
+        },
+        {
+          "time_min": 57.5,
+          "type": "refresh",
+          "active_nodes": 1288,
+          "messages": 685984
+        }
+      ]
+    }
+  },
+  "finalization": {
+    "active_replica_availability_reconstructed_from_seeded_membership_process": true,
+    "all_metrics_aggregated_from_results_per_lookup": true,
+    "state_size_mean_and_sd_use_same_query_source_sample": true
+  }
+}

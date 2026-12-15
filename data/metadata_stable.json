@@ -1,0 +1,99 @@
+{
+  "maintenance": {
+    "Kademlia": 8.580738095238033,
+    "Ping-pong": 0.0,
+    "total_control_messages": 720782,
+    "control_physical_hop_transmissions": 3617690,
+    "refresh_queries": 16800,
+    "bootstrap_queries": 0,
+    "active_node_minutes": 84000.00000000061
+  },
+  "state": {
+    "initial_mean_contacts": 140.88357142857143,
+    "initial_std_contacts": 5.105885414242254,
+    "mean_query_source_contacts": 140.89251366120217,
+    "std_query_source_contacts": 5.094331611462813
+  },
+  "events": {
+    "joins": 0,
+    "leaves": 0,
+    "realized_availability_percent": 100.0,
+    "refresh_queries": 16800,
+    "bootstrap_queries": 0,
+    "permanent_departures": 0
+  },
+  "event_log": [
+    {
+      "time_min": 2.5,
+      "type": "refresh",
+      "active_nodes": 1400,
+      "messages": 56000
+    },
+    {
+      "time_min": 7.5,
+      "type": "refresh",
+      "active_nodes": 1400,
+      "messages": 112000
+    },
+    {
+      "time_min": 12.5,
+      "type": "refresh",
+      "active_nodes": 1400,
+      "messages": 168000
+    },
+    {
+      "time_min": 17.5,
+      "type": "refresh",
+      "active_nodes": 1400,
+      "messages": 224008
+    },
+    {
+      "time_min": 22.5,
+      "type": "refresh",
+      "active_nodes": 1400,
+      "messages": 280246
+    },
+    {
+      "time_min": 27.5,
+      "type": "refresh",
+      "active_nodes": 1400,
+      "messages": 337672
+    },
+    {
+      "time_min": 32.5,
+      "type": "refresh",
+      "active_nodes": 1400,
+      "messages": 397522
+    },
+    {
+      "time_min": 37.5,
+      "type": "refresh",
+      "active_nodes": 1400,
+      "messages": 460532
+    },
+    {
+      "time_min": 42.5,
+      "type": "refresh",
+      "active_nodes": 1400,
+      "messages": 527108
+    },
+    {
+      "time_min": 47.5,
+      "type": "refresh",
+      "active_nodes": 1400,
+      "messages": 595702
+    },
+    {
+      "time_min": 52.5,
+      "type": "refresh",
+      "active_nodes": 1400,
+      "messages": 661080
+    },
+    {
+      "time_min": 57.5,
+      "type": "refresh",
+      "active_nodes": 1400,
+      "messages": 720782
+    }
+  ]
+}

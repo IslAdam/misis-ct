@@ -1,0 +1,278 @@
+[
+  {
+    "scenario": "stable",
+    "algorithm": "Kademlia",
+    "queries": 18300,
+    "successful": 18300,
+    "failed": 0,
+    "success_rate_percent": 100.0,
+    "hops": {
+      "mean": 2.7069398907103825,
+      "std": 1.0085518431180585,
+      "median": 3.0,
+      "p95": 4.0
+    },
+    "latency_ms": {
+      "mean": 50.21275956284153,
+      "std": 20.628502889522423,
+      "median": 49.5,
+      "p95": 86.0
+    },
+    "messages_per_lookup": {
+      "mean": 16.173224043715848,
+      "std": 5.931715557512779,
+      "median": 18.0,
+      "p95": 24.0
+    },
+    "physical_hop_transmissions": {
+      "mean": 81.36010928961748,
+      "std": 30.85703242483461,
+      "median": 82.0,
+      "p95": 132.0
+    },
+    "contacts_queried": {
+      "mean": 8.086612021857924,
+      "std": 2.9658577787563893,
+      "median": 9.0,
+      "p95": 12.0
+    },
+    "state_size_contacts_mean": 140.89251366120217,
+    "state_size_contacts_std": 5.094331611462813,
+    "maintenance_messages_per_active_node_min": 8.580738095238033,
+    "maintenance_total_messages": 720782,
+    "service_recovery_minutes": null,
+    "routing_state_recovery_minutes": null,
+    "recovery_status": "not_applicable"
+  },
+  {
+    "scenario": "stable",
+    "algorithm": "Ping-pong",
+    "queries": 18300,
+    "successful": 18300,
+    "failed": 0,
+    "success_rate_percent": 100.0,
+    "hops": {
+      "mean": 4.1493989071038255,
+      "std": 1.0390365173653517,
+      "median": 4.0,
+      "p95": 6.0
+    },
+    "latency_ms": {
+      "mean": 20.247814207650272,
+      "std": 5.191947416136623,
+      "median": 19.5,
+      "p95": 29.5
+    },
+    "messages_per_lookup": {
+      "mean": 1551.5751912568305,
+      "std": 1417.4710855815904,
+      "median": 1008.0,
+      "p95": 4350.0
+    },
+    "physical_hop_transmissions": {
+      "mean": 1551.5751912568305,
+      "std": 1417.4710855815904,
+      "median": 1008.0,
+      "p95": 4350.0
+    },
+    "contacts_queried": {
+      "mean": 544.222131147541,
+      "std": 370.00638399167457,
+      "median": 447.5,
+      "p95": 1197.0
+    },
+    "state_size_contacts_mean": 0.0,
+    "state_size_contacts_std": 0.0,
+    "maintenance_messages_per_active_node_min": 0.0,
+    "maintenance_total_messages": 0,
+    "service_recovery_minutes": null,
+    "routing_state_recovery_minutes": null,
+    "recovery_status": "not_applicable"
+  },
+  {
+    "scenario": "churn",
+    "algorithm": "Kademlia",
+    "queries": 18300,
+    "successful": 18286,
+    "failed": 14,
+    "success_rate_percent": 99.92349726775956,
+    "hops": {
+      "mean": 2.5351635130701085,
+      "std": 0.8940874624688229,
+      "median": 3.0,
+      "p95": 4.0
+    },
+    "latency_ms": {
+      "mean": 50.625724598053154,
+      "std": 29.835886413563745,
+      "median": 45.5,
+      "p95": 86.0
+    },
+    "messages_per_lookup": {
+      "mean": 13.74669145794597,
+      "std": 4.8761341687525945,
+      "median": 13.0,
+      "p95": 23.0
+    },
+    "physical_hop_transmissions": {
+      "mean": 69.03314010718583,
+      "std": 25.362000299254486,
+      "median": 66.0,
+      "p95": 114.0
+    },
+    "contacts_queried": {
+      "mean": 7.158974078530023,
+      "std": 2.427047282174471,
+      "median": 7.0,
+      "p95": 12.0
+    },
+    "state_size_contacts_mean": 140.793825136612,
+    "state_size_contacts_std": 5.079138194858663,
+    "maintenance_messages_per_active_node_min": 8.784151848841084,
+    "maintenance_total_messages": 679049,
+    "service_recovery_minutes": null,
+    "routing_state_recovery_minutes": null,
+    "recovery_status": "not_applicable"
+  },
+  {
+    "scenario": "churn",
+    "algorithm": "Ping-pong",
+    "queries": 18300,
+    "successful": 18286,
+    "failed": 14,
+    "success_rate_percent": 99.92349726775956,
+    "hops": {
+      "mean": 4.376572241058733,
+      "std": 1.132919632420183,
+      "median": 5.0,
+      "p95": 6.0
+    },
+    "latency_ms": {
+      "mean": 21.38390025155857,
+      "std": 5.660628384954667,
+      "median": 24.5,
+      "p95": 29.5
+    },
+    "messages_per_lookup": {
+      "mean": 1501.7511757628788,
+      "std": 1379.0838245459931,
+      "median": 1067.0,
+      "p95": 4540.75
+    },
+    "physical_hop_transmissions": {
+      "mean": 1501.7511757628788,
+      "std": 1379.0838245459931,
+      "median": 1067.0,
+      "p95": 4540.75
+    },
+    "contacts_queried": {
+      "mean": 522.8039483758066,
+      "std": 351.61064818431527,
+      "median": 469.0,
+      "p95": 1170.0
+    },
+    "state_size_contacts_mean": 0.0,
+    "state_size_contacts_std": 0.0,
+    "maintenance_messages_per_active_node_min": 0.0,
+    "maintenance_total_messages": 0,
+    "service_recovery_minutes": null,
+    "routing_state_recovery_minutes": null,
+    "recovery_status": "not_applicable"
+  },
+  {
+    "scenario": "mass_failure",
+    "algorithm": "Kademlia",
+    "queries": 18300,
+    "successful": 18297,
+    "failed": 3,
+    "success_rate_percent": 99.98360655737704,
+    "hops": {
+      "mean": 2.6534951084877303,
+      "std": 0.9683773258178233,
+      "median": 3.0,
+      "p95": 4.0
+    },
+    "latency_ms": {
+      "mean": 50.519101492047874,
+      "std": 24.16653984585644,
+      "median": 49.5,
+      "p95": 86.0
+    },
+    "messages_per_lookup": {
+      "mean": 15.268076733890801,
+      "std": 5.610441046216502,
+      "median": 15.0,
+      "p95": 24.0
+    },
+    "physical_hop_transmissions": {
+      "mean": 76.7707274416571,
+      "std": 29.22504130029641,
+      "median": 74.0,
+      "p95": 128.0
+    },
+    "contacts_queried": {
+      "mean": 7.754713887522545,
+      "std": 2.783540108572139,
+      "median": 8.0,
+      "p95": 12.0
+    },
+    "state_size_contacts_mean": 140.858087431694,
+    "state_size_contacts_std": 5.104120831204849,
+    "maintenance_messages_per_active_node_min": 8.50674603174595,
+    "maintenance_total_messages": 685984,
+    "service_recovery_minutes": null,
+    "routing_state_recovery_minutes": null,
+    "recovery_status": {
+      "Kademlia": "Порог 95% базовой успешности не пересекался; восстановление сервиса не требовалось. Порог живых контактов в таблицах не достигнут до конца наблюдения.",
+      "Ping-pong": "Порог 95% базовой успешности не пересекался; восстановление сервиса не требовалось. Ping-pong не хранит таблиц маршрутизации."
+    }
+  },
+  {
+    "scenario": "mass_failure",
+    "algorithm": "Ping-pong",
+    "queries": 18300,
+    "successful": 18297,
+    "failed": 3,
+    "success_rate_percent": 99.98360655737704,
+    "hops": {
+      "mean": 4.278898180029513,
+      "std": 1.0967062870754958,
+      "median": 4.0,
+      "p95": 6.0
+    },
+    "latency_ms": {
+      "mean": 20.895228726020658,
+      "std": 5.480685435968962,
+      "median": 19.5,
+      "p95": 29.5
+    },
+    "messages_per_lookup": {
+      "mean": 1519.8039569328305,
+      "std": 1405.0671972556172,
+      "median": 1029.0,
+      "p95": 4461.4000000000015
+    },
+    "physical_hop_transmissions": {
+      "mean": 1519.8039569328305,
+      "std": 1405.0671972556172,
+      "median": 1029.0,
+      "p95": 4461.4000000000015
+    },
+    "contacts_queried": {
+      "mean": 529.5187735694376,
+      "std": 360.6717738228404,
+      "median": 454.0,
+      "p95": 1174.0
+    },
+    "state_size_contacts_mean": 0.0,
+    "state_size_contacts_std": 0.0,
+    "maintenance_messages_per_active_node_min": 0.0,
+    "maintenance_total_messages": 0,
+    "service_recovery_minutes": null,
+    "routing_state_recovery_minutes": null,
+    "recovery_status": {
+      "Kademlia": "Порог 95% базовой успешности не пересекался; восстановление сервиса не требовалось. Порог живых контактов в таблицах не достигнут до конца наблюдения.",
+      "Ping-pong": "Порог 95% базовой успешности не пересекался; восстановление сервиса не требовалось. Ping-pong не хранит таблиц маршрутизации."
+    }
+  }
+]

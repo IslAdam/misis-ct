@@ -1,0 +1,53 @@
+{
+  "expected_row_count": true,
+  "rows_total": 109800,
+  "per_scenario_algorithm_counts": {
+    "churn/Kademlia": 18300,
+    "churn/Ping-pong": 18300,
+    "mass_failure/Kademlia": 18300,
+    "mass_failure/Ping-pong": 18300,
+    "stable/Kademlia": 18300,
+    "stable/Ping-pong": 18300
+  },
+  "all_source_replicas_paired": true,
+  "paired_success_outcomes_identical": true,
+  "all_failed_searches_had_zero_available_replicas": true,
+  "replica_availability_recorded": true,
+  "all_sources_active_by_generation": true,
+  "unique_algorithm_query_keys": true,
+  "success_values_binary": true,
+  "nonnegative_messages_and_transmissions": true,
+  "k_bucket_capacity_respected_initial": true,
+  "no_self_contacts_initial": true,
+  "graph_connected": true,
+  "mass_failure_selected_count": 112,
+  "id_independence": {
+    "pearson_physical_index_gap_vs_xor_bucket": 0.003653444417291536,
+    "spearman_physical_index_gap_vs_xor_bucket": -0.007572739852372078,
+    "id_assignment": "independent random 160-bit IDs in draw order; not sorted by physical node index"
+  },
+  "max_parallel_observed": 3,
+  "alpha_limit_respected": true,
+  "max_find_reply_contacts": 20,
+  "find_reply_respects_k": true,
+  "kad_messages_equal_rpc_requests_plus_responses": true,
+  "ping_physical_transmissions_equal_messages": true,
+  "kad_physical_transmissions_cover_messages": true,
+  "mass_failure_nodes_active_before_30": true,
+  "mass_failure_nodes_never_sources_after_30": true,
+  "mass_failure_pre_event_query_count": 9260,
+  "mass_failure_post_event_query_count": 9040,
+  "latencies_finite_successful": true,
+  "no_missing_hops_successful": true,
+  "scenario_active_replica_consistency": true,
+  "failed_queries_by_scenario": {
+    "stable": 0,
+    "churn": 14,
+    "mass_failure": 3
+  },
+  "zero_available_replica_failures_by_scenario": {
+    "stable": 0,
+    "churn": 14,
+    "mass_failure": 3
+  }
+}

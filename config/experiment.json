@@ -1,0 +1,48 @@
+{
+  "variant": 35,
+  "student": "Исланов Адам",
+  "group": "Указать группу",
+  "nodes": 1400,
+  "failure_percent": 8,
+  "requests_per_scenario": 18300,
+  "duration_minutes": 60,
+  "seed": 35,
+  "graph": {
+    "model": "connected Watts-Strogatz undirected graph",
+    "degree": 8,
+    "rewiring_probability": 0.12
+  },
+  "kademlia": {
+    "id_bits": 160,
+    "bucket_size_k": 20,
+    "parallelism_alpha": 3,
+    "max_contact_queries": 80,
+    "routing_table_refresh_minutes": 5.0,
+    "refresh_phase_minutes": 2.5,
+    "failed_contact_timeout_ms": 250.0,
+    "lookup_timeout_ms": 2000.0,
+    "replication_factor": 3,
+    "refresh_buckets_per_node_per_cycle": 1,
+    "join_bootstrap_contacts": 1
+  },
+  "churn": {
+    "mean_online_minutes": 7.5,
+    "target_unavailability_percent": 8.0,
+    "mean_offline_minutes": 0.6521739130434783,
+    "initialization": "stationary_alternating_exponential"
+  },
+  "mass_failure": {
+    "time_minute": 30.0,
+    "nodes_percent": 8.0,
+    "duration_minutes": null,
+    "behavior": "permanent_leave_until_end_of_simulation"
+  },
+  "network_timing": {
+    "one_way_link_ms": 2.0,
+    "node_processing_ms": 0.5
+  },
+  "ping_pong": {
+    "description": "Flood PING over currently active graph links with duplicate suppression; first reachable replica returns PONG on the BFS parent path",
+    "lookup_timeout_ms": 2000.0
+  }
+}

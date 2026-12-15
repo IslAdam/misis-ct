@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "purpose": "Independent small-scale execution of the final simulator code; this test dataset is not mixed into the 109800-row experiment.",
+  "nodes": 400,
+  "requests_per_scenario_per_algorithm": 300,
+  "total_rows": 1800,
+  "checks": {
+    "all_three_scenarios_completed": true,
+    "alpha_maximum_observed": 3,
+    "FIND_NODE_reply_contacts_maximum": 20,
+    "mass_failure_starts_at_minute_30": true,
+    "departed_nodes_never_become_sources_after_failure": true,
+    "paired_queries_match": true
+  }
+}

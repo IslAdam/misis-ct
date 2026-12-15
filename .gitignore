@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+*.log
+run.status
+report/rendered/
+report/pdf_qa/
+data_test*/
+data_3000/
+profile_3000/
